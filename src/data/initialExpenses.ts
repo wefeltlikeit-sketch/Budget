@@ -1,0 +1,25 @@
+import type { Expense } from '../lib/types';
+
+export const initialExpenses: Expense[] = [
+  { id: 'imp-1', name: 'Mortgage', amount: 714, category: 'Mortgage', account: 'Bbt Old', frequency: 'monthly', dueDate: '2026-01-31', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-2', name: 'Harrison REMC (Electric)', amount: 325, category: 'Utilities', account: 'Bbt Old', frequency: 'monthly', dueDate: '2026-01-06', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-3', name: 'ATT Phone', amount: 123, category: 'Cell Phone', account: 'Bbt Old', frequency: 'monthly', dueDate: '2026-01-13', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-4', name: 'Mainstream Apple (Internet)', amount: 84, category: 'Internet', account: 'Apple', frequency: 'monthly', dueDate: '2026-01-22', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-5', name: 'State Farm (Insurance)', amount: 321, category: 'Insurance', account: 'Bbt Old', frequency: 'monthly', dueDate: '2026-01-21', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-6', name: 'YMCA', amount: 56, category: 'Medical', account: 'Bbt New', frequency: 'monthly', dueDate: '2026-01-01', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-7', name: 'Apple One+', amount: 38, category: 'Subscriptions', account: 'Apple', frequency: 'monthly', dueDate: '2026-01-01', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-8', name: 'Amazon Prime', amount: 5, category: 'Subscriptions', account: 'Bbt Old', frequency: 'monthly', dueDate: '2026-01-14', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-9', name: 'Amazon Music', amount: 11, category: 'Subscriptions', account: 'Bbt Old', frequency: 'monthly', dueDate: '2026-01-28', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-10', name: 'Peacock', amount: 13.99, category: 'Subscriptions', account: 'Apple', frequency: 'monthly', dueDate: '2026-01-16', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-11', name: 'Hulu / Disney / Roku', amount: 2.99, category: 'Subscriptions', account: 'Apple', frequency: 'monthly', dueDate: '2026-01-23', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-12', name: 'Disney Hulu (Amex)', amount: 4.99, category: 'Subscriptions', account: 'Apple', frequency: 'monthly', dueDate: '2026-01-25', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-13', name: 'iTunes', amount: 14, category: 'Subscriptions', account: 'Apple', frequency: 'monthly', dueDate: '2026-01-26', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-14', name: 'Sirius XM', amount: 5.30, category: 'Subscriptions', account: 'Apple', frequency: 'monthly', dueDate: '2026-01-02', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-15', name: 'Midjourney', amount: 20, category: 'Subscriptions', account: 'Apple', frequency: 'monthly', dueDate: '2026-01-21', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-16', name: 'Grok', amount: 30, category: 'Subscriptions', account: 'Apple', frequency: 'monthly', dueDate: '2026-05-17', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-17', name: 'Claude AI', amount: 20, category: 'Subscriptions', account: 'Apple', frequency: 'monthly', dueDate: '2026-03-10', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-18', name: 'Car Wash', amount: 20, category: 'Car Maintenance', account: 'Apple', frequency: 'monthly', dueDate: '2026-01-03', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-19', name: 'Best Buy', amount: 0.01, category: 'Entertainment', account: 'Bbt New', frequency: 'monthly', dueDate: '2026-01-09', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-20', name: 'Rumpke (Trash)', amount: 112, category: 'Miscellaneous', account: 'Bbt Old', frequency: 'quarterly', dueDate: '2026-03-26', type: 'imported', isProjected: false, active: true },
+  { id: 'imp-21', name: 'Apple Installment', amount: 130, category: 'Loan Payment', account: 'Apple', frequency: 'monthly', dueDate: '2026-05-31', type: 'imported', isProjected: false, active: true },
+];
