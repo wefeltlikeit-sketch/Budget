@@ -1,10 +1,16 @@
 # CQL Clarity
 
-A browser-based tool that turns pasted **Clinical Quality Language (CQL)** into a
-plain-English breakdown for business users — plus lightweight learning material.
-It is a **structural reader, not a compiler**: it never claims your CQL is valid,
-and it clearly separates what it *detected*, what it *inferred*, and what it
-*cannot determine*.
+A browser-based tool that turns pasted **CQL or compiled ELM (JSON)** into a
+plain-English breakdown for business users — plus audience-tuned spec documents
+and lightweight learning material. It is a **structural reader, not a compiler**:
+for CQL it never claims the code is valid, and it clearly separates what it
+*detected*, what it *inferred*, and what it *cannot determine*.
+
+**CQL vs ELM input.** The tool auto-detects which you paste. CQL is read with a
+scanner (heuristic). **ELM** is the compiled form of CQL, so it is parsed
+*exactly* — references, retrieves, data types, and source ranges come straight
+from the tree, and confidence is reported as High. If your pipeline already
+produces ELM, paste that for the most accurate output.
 
 ## Run it
 
@@ -23,8 +29,10 @@ in the visitor's browser; no CQL ever leaves their machine.
 |------|---------|
 | `index.html` | Page shell, layout, navigation |
 | `app.js` | UI rendering (all untrusted values HTML-escaped) |
-| `analyzer.js` | Pure analysis engine — no DOM, unit-testable |
-| `analyzer.test.js` | Node test suite for the engine |
+| `analyzer.js` | CQL analysis engine + shared `assemble()` — no DOM, unit-testable |
+| `elm.js` | ELM (JSON) ingestion → same analysis object shape |
+| `spec.js` | Spec Document Generator (business / engineer) |
+| `*.test.js` | Node test suites |
 
 ## Tests
 

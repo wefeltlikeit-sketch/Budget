@@ -10,7 +10,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "test": "node --test cql/analyzer.test.js cql/spec.test.js"
+    "test": "node --test cql/analyzer.test.js cql/spec.test.js cql/elm.test.js"
   },
   "dependencies": {
     "@astrojs/react": "^6.0.0",
