@@ -1,0 +1,4 @@
+{
+  "//": "Scopes this folder to CommonJS so Node treats analyzer.js / analyzer.test.js as CJS. Browsers load analyzer.js as a classic <script> regardless.",
+  "type": "commonjs"
+}
